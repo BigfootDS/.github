@@ -3,9 +3,9 @@
 
 ### Latest Articles
 <!-- BLOG-POST-LIST:START -->
-- [2025 Year In Review](https://bigfootds.com/news/6abc93e9f576bac82f5f8fe6/)
-- [2024 Year In Review](https://bigfootds.com/news/6abc934df576bac82f5f8fe5/)
-- [Website Overhaul](https://bigfootds.com/news/6abc9266f576bac82f5f8fe3/)
+- [2025 Year In Review](https://bigfootds.com/news/6b13a3886dbc48bdf20a9c36/)
+- [2024 Year In Review](https://bigfootds.com/news/6b13a3156dbc48bdf20a9c32/)
+- [Website Overhaul](https://bigfootds.com/news/6b13a2ab6dbc48bdf20a9c2f/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="center">BigfootDS On Other Platforms</h3>
