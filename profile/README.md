@@ -1,13 +1,6 @@
 <h1 align="center">Welcome to BigfootDS</h1>
 <h3 align="center">Software development company specializing in gamedev, with a love for webdev and FOSS as well.</h3>
 
-### Latest Articles
-<!-- BLOG-POST-LIST:START -->
-- [2025 Year In Review](https://bigfootds.com/news/6b13a3886dbc48bdf20a9c36/)
-- [2024 Year In Review](https://bigfootds.com/news/6b13a3156dbc48bdf20a9c32/)
-- [Website Overhaul](https://bigfootds.com/news/6b13a2ab6dbc48bdf20a9c2f/)
-<!-- BLOG-POST-LIST:END -->
-
 <h3 align="center">BigfootDS On Other Platforms</h3>
 <p align="center">
 <a href="https://bigfootds.com/" target="blank"><img align="center" src="./assets/internet.svg" alt="bigfootds" height="30" width="40" /></a>
